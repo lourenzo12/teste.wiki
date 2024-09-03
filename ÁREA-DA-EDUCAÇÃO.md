@@ -7,3 +7,8 @@ O Calendário de Eventos Educacionais é um site dedicado a listar e promover ev
 6.	Feedback e Avaliações: Após participar de um evento, os usuários podem deixar feedback e avaliações, ajudando outros a decidir se devem participar de eventos semelhantes no futuro.
 7.	Colaboração com Instituições: O site pode colaborar com escolas, universidades e outras instituições para garantir uma ampla gama de eventos e atualizações regulares.
 Esse tipo de site ajuda a centralizar e divulgar informações sobre eventos educativos, promovendo uma maior participação da comunidade e facilitando o acesso a oportunidades de aprendizado.**# ## ## ******
+
+ |   ID          | Descrição     | saída         | Pré-Condição|
+ | ------------- | ------------- | ------------- | -------------   |
+ | Matricula     | Ensino        | Diploma       | Aula presencial |
+ |* * 
